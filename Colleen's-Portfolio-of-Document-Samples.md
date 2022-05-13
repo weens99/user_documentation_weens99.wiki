@@ -8,3 +8,4 @@ Creating a table in GitHub:
 | Column1 Text | Column2 Text | Column3 Text |
 | Column1 Text | Column2 Text | Column3 Text |
 
+![These are sunflowers.](https://github.com/weens99/user_documentation_weens99/blob/main/sunflower.jpg)
