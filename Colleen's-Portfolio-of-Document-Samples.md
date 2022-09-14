@@ -1,6 +1,7 @@
 # Table of Contents
 1. [Welcome to the user_documentation_weens99 wiki!](#Welcome-to-the-user_documentation_weens99-wiki!)
 2. [Here you will find samples of my technical writing skills for software documentation.](#Here-you-will-find-samples-of-my-technical-writing-skills-for-software-documentation.)
+3. [Teaching Gramma How to Pay the Bill](https://github.com/weens99/user_documentation_weens99/wiki/Teaching-Gramma-How-to-Total-the-Bill)
 
 # Welcome to the user_documentation_weens99 wiki!
 ## Here you will find samples of my technical writing skills for software documentation.
